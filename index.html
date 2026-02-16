@@ -1,0 +1,1275 @@
+    <html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Bazzar</title>
+    <link rel="stylesheet" href="index.css">
+    <!-- Bootstrap & Font Awesome -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#"><span>Wedding</span>Bazzar</a>
+            <div class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#links">
+                <i class="fa-solid fa-bars" id="menu"></i>
+            </div>
+            <div class="collapse navbar-collapse justify-content-end " id="links">
+                <ul class="navbar-nav my-2 me-1 ">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#vendor-container">Vendor</a></li>
+                      <li class="nav-item"><a class="nav-link" href="#container-signature">Venues</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#path">Card</a></li>
+                    <!-- <li class="nav-item"><a class="nav-link" href="#">Award</a></li> -->
+                   
+                    <!-- <li class="nav-item"><a class="nav-link" href="#">customers</a></li> -->
+                    <li class="nav-item"><a class="nav-link" href="#love">Blog</a></li>
+                    <!-- <li class="nav-item"><a href="" class=" nav-link login">login</a></li> -->
+                     <button class="login">login</button>
+                </ul>
+                <!-- <form class="d-flex" id="search" role="search">
+                    <input class="me-2 justify-content-end" type="search" placeholder="Search" aria-label="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </form> -->
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div id="home">
+        <div class="sec-content">
+            <h1><span>Wedding Planning</span> Platform</h1>
+            <p>Hire the best vendors such as photographers, makeup artists, mandap decorators, caterers
+                in one place.</p>
+            <!-- <video src="./15805103-hd_1920_1080_25fps.mp4" loop muted autoplay class="videos"></video> -->
+            <!--  <video src="./3188991-hd_1920_1080_25fps.mp4" loop muted autoplay class="videos"></video> -->
+            <!-- <video src="./4124198-hd_1920_1080_24fps.mp4" loop muted autoplay class="videos"></video> -->
+            <video src="./homeImage/./8502758-uhd_3840_2160_24fps.mp4" loop muted autoplay class="videos"></video>
+           
+            <div class="dark"></div>
+            
+            <!-- <div class="home-select ">
+
+                <div class="btn-group">
+                    <button type="button" class="btn dropdown-toggle select" data-bs-toggle="dropdown"
+                        aria-expanded="false">
+                        Search for vendor
+                    </button>
+                    <ul class="dropdown-menu dropdown-menu-end">
+                        <li><button class="dropdown-item" type="button">Makeup artiest</button></li>
+                        <li><button class="dropdown-item" type="button">Decorator</button></li>
+                        <li><button class="dropdown-item" type="button">Caterers</button></li>
+                        <li><button class="dropdown-item" type="button">Photographer</button></li>
+                        <li><button class="dropdown-item" type="button">Planner</button></li>
+                        <li><button class="dropdown-item" type="button">Cars</button></li>
+                        <li><button class="dropdown-item" type="button">Honeymoon</button></li>
+
+                    </ul>
+                </div>
+                <div class="btn-group ">
+                    <button type="button" class="btn dropdown-toggle select" data-bs-toggle="dropdown"
+                        aria-expanded="false">
+                        Wedding city
+                    </button>
+                    <ul class="dropdown-menu dropdown-menu-end">
+                        <li><button class="dropdown-item" type="button">chennai</button></li>
+                        <li><button class="dropdown-item" type="button">Kerela</button></li>
+                        <li><button class="dropdown-item" type="button">Delhi</button></li>
+                         <li><button class="dropdown-item" type="button">Goa</button></li>
+                          <li><button class="dropdown-item" type="button">Assam</button></li>
+                           <li><button class="dropdown-item" type="button">Manali</button></li>
+                    </ul>
+                </div>
+
+                <button class="btn one-btn" style="color:white;">Find vendor<i class="fa-solid fa-arrow-right"
+                        style="margin-right:10px !important; font-size:20px !important;"></i></button>
+
+            </div> -->
+
+
+            <div class="home-select">
+
+    <select class="form-select select w-auto" id="vendorSelect">
+        <option selected disabled>Search for vendor</option>
+        <option value="">Makeup Artist</option>
+        <option value="">Decorator</option>
+        <option value="">Caterers</option>
+        <option value="">Photographer</option>
+        <option value="">Planner</option>
+        <option value="">Cars</option>
+        <option value="">Honeymoon</option>
+    </select>
+
+    <select class="form-select select w-auto" id="citySelect">
+        <option selected disabled>Wedding city</option>
+        <option value="Chennai">Chennai</option>
+        <option value="Kerala">Kerala</option>
+        <option value="Delhi">Delhi</option>
+        <option value="Goa">Goa</option>
+        <option value="Assam">Assam</option>
+        <option value="Manali">Manali</option>
+    </select>
+
+
+
+
+    <button class="btn one-btn" type="button" id="vendor-last">
+        Find vendor
+        <i class="fa-solid fa-arrow-right"
+           style="margin-left:5px; font-size:20px;"></i>
+    </button>
+
+</div>
+
+
+           <div class="login-page">
+                <div class="login-container">
+                    <div class="btn-groups"><button class="log-one log active">Register</button><button class="log-two log">Vendor</button></div>
+                    
+                       <div class="otp active">
+                        <h2>Customer Registration</h2>
+                        <h3>Create your account to start booking events</h3>
+                        <div class="log-input">
+                          
+                            <input type="email" placeholder="Enter your email address" id="register">
+                            <button class="mt-3" id="register-btn">Send OTP</button>
+                        </div>
+                        <h4>Already have an account? <a href="">login here</a></h4>
+                       </div>
+
+                        <div class="otp">
+                        <h2>Vendor Registration</h2>
+                        <h3>Create your vendor account to start booking events</h3>
+                        <div class="log-input">
+                          
+                            <input type="email" placeholder="Enter your email address">
+                            <button class="mt-3">Send OTP</button>
+                        </div>
+                        <h4>Already have an account? <a href="">login here</a></h4>
+                       </div>
+                  
+                       <i class="fa-solid fa-xmark" id="otp-cross"></i>
+                </div>
+           </div>
+
+        </div>
+    </div>
+
+
+
+    <!-- ABOUT SECTION -->
+<section id="about" class="r">
+    <div class="container text-center">
+       <div class=" gap-5 justify-content-center about-row">
+         <div class="about-box p-4 ">
+            <h1 class=" fw-bold">About Us</h1>
+            <p class="mt-3">
+               Welcoming a new life into the world is a journey filled with anticipation, joy, and unforgettable moments. Our Baby Shower and Gender Reveal Party Planning services are designed to celebrate these milestones in a way that’s as special and unique as your growing family. From intimate gatherings to elaborate celebrations, Final Touch Events creates bespoke events that capture the essence of this exciting time, ensuring every detail reflects the wonder of the upcoming arrival.
+            </p>
+            <p class="mt-5">Enjoy event related all services & production under one roof</p>
+            <h1 class="mt-2">Events Productions</h1>
+          
+        </div>
+
+        <div class="container mt-5">
+            <div class="row justify-content-center gap-5">
+               
+                <img src="./homeImage/./planner100.png" alt="" class="img-fluid col-md-2 col-sm-6" style="width:150px;height:150px;object-fit: cover;border: solid var(--pink);border-radius:50%;">
+                <img src="./homeImage/./planner101.png" alt="" class="img-fluid col-md-2 col-sm-6" style="width:150px;height:150px;object-fit: cover;border: solid var(--pink);border-radius:50%;">
+                <img src="./homeImage/./planner102.png" alt="" class="img-fluid col-md-2 col-sm-6" style="width:150px;height:150px;object-fit: cover;border: solid var(--pink);border-radius:50%;">
+                <img src="./homeImage/./planner103.png" alt="" class="img-fluid col-md-2 col-sm-6" style="width:150px;height:150px;object-fit: cover;border: solid var(--pink);border-radius:50%;">
+               
+                
+                
+            </div>
+        </div>
+        
+       </div>
+    </div>
+</section>
+
+    <!-- Vendor categories -->
+
+    <div id="vendor-container">
+        <div class="container-fluid">
+            <div class="vendor-text">
+                <h1><span>Vendor</span> categories</h1>
+                <div class="vendor-btns">
+                    <!-- <div class="vendor-btn vendor-btn-left"><i class="fa-solid fa-arrow-left"></i></div>
+                    <div class="vendor-btn vendor-btn-right"><i class="fa-solid fa-arrow-right"></i></div> -->
+                </div>
+            </div>
+
+            <div class="container col-12">
+                <div class="vendor-flex">
+                    <div class="vendor-box">
+
+                        <div class="row justify-content-md-center justify-content-center m-1 ">
+
+                            <div class="card col-md-3 col-6 "><a href="./makeup/vendor.html">
+                                    <div class="vendor-box-child">
+                                        <img src="./homeImage/./bride-6171757_640.jpg" alt="" class="card-img-top img-fluid">
+                                        <h3 class="card-title ps-1">Makeup artists</h3>
+                                        <p class="card-text ps-1">25,129<i class="fa-solid fa-arrow-right"></i></p>
+                                    </div>
+                                </a></div>
+
+                            <div class="card col-md-3 col-6"><a href="./decoration/vendor.html">
+                                    <div class="vendor-box-child ">
+                                        <img src="./homeImage/./wedding-1846114_640.jpg" alt="" class="card-img-top img-fluid">
+                                        <h3 class="card-title ps-1">Decorator</h3>
+                                        <p class="card-text ps-1">25,129<i class="fa-solid fa-arrow-right"></i></p>
+                                    </div>
+                                </a></div>
+
+                            <div class="card col-md-3 col-6"><a href="./food/vendor.html">
+                                    <div class="vendor-box-child ">
+                                        <img src="./homeImage/./istockphoto-650682832-1024x1024.jpg" alt="" class="card-img-top img-fluid" >
+                                        <h3 class="card-title ps-1">Caterers</h3>
+                                        <p class="card-text ps-1">25,129<i class="fa-solid fa-arrow-right"></i></p>
+                                    </div>
+                                </a></div>
+
+                            <!-- <div class="card col-md-2 col-4"><a href="">
+                                    <div class="vendor-box-child ">
+                                        <img src="3.jpeg" alt="" class="card-img-top img-fluid">
+                                        <h3 class="card-title">Makeup artists</h3>
+                                        <p class="card-text">25,129<i class="fa-solid fa-arrow-right"></i></p>
+                                    </div>
+                                </a></div>
+
+                            <div class="card col-md-2 col-4 me-md-3"><a href="">
+                                    <div class="vendor-box-child ">
+                                        <img src="3.jpeg" alt="" class="card-img-top img-fluid">
+                                        <h3 class="card-title">Makeup artists</h3>
+                                        <p class="card-text">25,129<i class="fa-solid fa-arrow-right"></i></p>
+                                    </div>
+                                </a></div> -->
+
+                            <div class="card col-md-3 col-6"><a href="./photo/vendor.html">
+                                    <div class="vendor-box-child">
+                                        <img src="./homeImage/./istockphoto-1423343445-1024x1024.jpg" alt="" class="card-img-top img-fluid" >
+                                        <h3 class="card-title ps-1">Photographer</h3>
+                                        <p class="card-text ps-1">25,129<i class="fa-solid fa-arrow-right"></i></p>
+                                    </div>
+                                </a></div>
+
+                            <!-- <div class="card col-md-3 col-6"><a href="">
+                                    <div class="vendor-box-child ">
+                                        <img src="mak.jpeg" alt="" class="card-img-top img-fluid">
+                                        <h3 class="card-title">Makeup artists</h3>
+                                        <p class="card-text">25,129<i class="fa-solid fa-arrow-right"></i></p>
+                                    </div>
+                                </a></div>
+
+                            <div class="card col-md-3 col-6"><a href="">
+                                    <div class="vendor-box-child ">
+                                        <img src="mak.jpeg" alt="" class="card-img-top img-fluid">
+                                        <h3 class="card-title">Makeup artists</h3>
+                                        <p class="card-text">25,129<i class="fa-solid fa-arrow-right"></i></p>
+                                    </div>
+                                </a></div> -->
+
+                            <!-- <div class="card col-md-3 col-6"><a href="">
+                                    <div class="vendor-box-child ">
+                                        <img src="mak.jpeg" alt="" class="card-img-top img-fluid">
+                                        <h3 class="card-title">Makeup artists</h3>
+                                        <p class="card-text">25,129<i class="fa-solid fa-arrow-right"></i></p>
+                                    </div>
+                                </a></div>
+
+                            <div class="card col-md-3 col-6"><a href="">
+                                    <div class="vendor-box-child ">
+                                        <img src="mak.jpeg" alt="" class="card-img-top img-fluid">
+                                        <h3 class="card-title">Makeup artists</h3>
+                                        <p class="card-text">25,129<i class="fa-solid fa-arrow-right"></i></p>
+                                    </div>
+                                </a></div> -->
+
+
+
+
+
+
+                        </div>
+
+
+
+
+
+
+
+
+
+
+
+                    </div>
+                    <div class="vendor-box ">
+                        <div class="row justify-content-md-center justify-content-center m-1">
+
+                            <div class="card col-md-3 col-6"><a href="">
+                                    <div class="vendor-box-child">
+                                        <img src="./homeImage/istockphoto-887337790-1024x1024.jpg" alt="" class="card-img-top img-fluid">
+                                        <h3 class="card-title">Planner</h3>
+                                        <p class="card-text">25,129<i class="fa-solid fa-arrow-right"></i></p>
+                                    </div>
+                                </a></div>
+
+                            <!-- <div class="card col-md-3 col-6"><a href="">
+                                    <div class="vendor-box-child ">
+                                        <img src="mak.jpeg" alt="" class="card-img-top img-fluid">
+                                        <h3 class="card-title">Makeup artists</h3>
+                                        <p class="card-text">25,129<i class="fa-solid fa-arrow-right"></i></p>
+                                    </div>
+                                </a></div>
+
+                            <div class="card col-md-3 col-6"><a href="">
+                                    <div class="vendor-box-child ">
+                                        <img src="mak.jpeg" alt="" class="card-img-top img-fluid">
+                                        <h3 class="card-title">Makeup artists</h3>
+                                        <p class="card-text">25,129<i class="fa-solid fa-arrow-right"></i></p>
+                                    </div>
+                                </a></div> -->
+
+                            <!-- <div class="card col-md-3 col-6"><a href="">
+                                    <div class="vendor-box-child ">
+                                        <img src="mak.jpeg" alt="" class="card-img-top img-fluid">
+                                        <h3 class="card-title">Makeup artists</h3>
+                                        <p class="card-text">25,129<i class="fa-solid fa-arrow-right"></i></p>
+                                    </div>
+                                </a></div>
+
+                            <div class="card col-md-3 col-6"><a href="">
+                                    <div class="vendor-box-child ">
+                                        <img src="mak.jpeg" alt="" class="card-img-top img-fluid">
+                                        <h3 class="card-title">Makeup artists</h3>
+                                        <p class="card-text">25,129<i class="fa-solid fa-arrow-right"></i></p>
+                                    </div>
+                                </a></div> -->
+
+                            <div class="card col-md-3 col-6"><a href="">
+                                    <div class="vendor-box-child">
+                                        <img src="./homeImage/./istockphoto-1332225192-1024x1024.jpg" alt="" class="card-img-top img-fluid">
+                                        <h3 class="card-title">cars</h3>
+                                        <p class="card-text">25,129<i class="fa-solid fa-arrow-right"></i></p>
+                                    </div>
+                                </a></div>
+
+                            <div class="card col-md-3 col-6"><a href="./dj/vendor.html">
+                                    <div class="vendor-box-child ">
+                                        <img src="./homeImage/./istockphoto-1161017019-1024x1024.jpg" alt="" class="card-img-top img-fluid">
+                                        <h3 class="card-title">Djs</h3>
+                                        <p class="card-text">25,129<i class="fa-solid fa-arrow-right"></i></p>
+                                    </div>
+                                </a></div>
+
+                            <div class="card col-md-3 col-6"><a href="">
+                                    <div class="vendor-box-child ">
+                                        <img src="./homeImage/./istockphoto-1196528669-1024x1024.jpg" alt="" class="card-img-top img-fluid">
+                                        <h3 class="card-title">Honymoon</h3>
+                                        <p class="card-text">25,129<i class="fa-solid fa-arrow-right"></i></p>
+                                    </div>
+                                </a></div>
+
+
+
+
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="vendor-rount-btn-group">
+            <div class="vendor-round vendor-left active"></div>
+            <div class="vendor-round vendor-right"></div>
+        </div>
+    </div>
+
+
+
+    <!-- our signature venues -->
+
+    <div class="container-fluid mt-5" id="container-signature">
+
+        <div class="signature-text mx-auto text-center">
+            <h1 class="mt-5 signature-head">Our Signature Venues</h1>
+            <p>Each venue offers a unique atmosphere and style. perfectly suied for your dream Wedding
+                celebration
+            </p>
+        </div>
+
+        <div class="container">
+            <div class="row justify-content-center" id="singnature-card">
+
+
+                <div class="card col-lg-4 col-md-6" style="padding:0;">
+                    <div class="sig-card-img">
+                        <img src="./homeImage/./Dreams Tulum Indian Wedding - Del Sol Photography.jpeg"
+                            class="card-img-top img-fluid" alt="Wedding Image">
+                        <p>Grand Regal</p>
+
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                    <div class="card-body p-3">
+                        <h1>The Grand Regal Manor</h1>
+                        <p>Oplulent heritage venue with stunning architecutual details</p>
+                        <div class="card-social">
+                            <p><i class="fa-solid fa-user"></i>200-300 guests</p>
+                            <p><i class="fa-solid fa-location-dot"></i>Chennai,TamilNadu</p>
+                        </div>
+                        <button>view Details</button>
+                    </div>
+                </div>
+
+                <div class="card col-lg-4 col-md-6" style="padding:0;">
+                    <div class="sig-card-img">
+                        <img src="./homeImage/./3 (2).jpeg" class="card-img-top img-fluid" alt="Wedding Image">
+                        <p>Azure Coast </p>
+
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                    <div class="card-body p-3">
+                        <h1>Azure Coast Pavilion</h1>
+                        <p>Romantic  waterfront venue with panoramic ocean views</p>
+                        <div class="card-social">
+                            <p><i class="fa-solid fa-user"></i>250-550 guests</p>
+                            <p><i class="fa-solid fa-location-dot"></i>Kollam,Kerela</p>
+                        </div>
+                        <button>view Details</button>
+                    </div>
+                </div>
+
+                <div class="card col-lg-4 col-md-6" style="padding:0;">
+                    <div class="sig-card-img">
+                        <img src="./homeImage/./Premium Photo _ Gorgeous Taj Mahal, symbol of India, Agra, Uttar Pradesh_.jpeg" class="card-img-top img-fluid" alt="Wedding Image">
+                        <p>Whispering</p>
+
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                    <div class="card-body p-3">
+                        <h1>The Barn at whispering Pines</h1>
+                        <p>Charming rustic setting surrounded by nature's</p>
+                        <div class="card-social">
+                            <p><i class="fa-solid fa-user"></i>150-300 guests</p>
+                            <p><i class="fa-solid fa-location-dot"></i>Agra Delhi</p>
+                        </div>
+                        <button>view Details</button>
+                    </div>
+                </div>
+
+                <div class="card col-lg-4 col-md-6" style="padding:0;">
+                    <div class="sig-card-img">
+                        <img src="./homeImage/./Beautiful beach wedding_.jpeg"
+                            class="card-img-top img-fluid" alt="Wedding Image">
+                        <p>Azure</p>
+
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                    <div class="card-body p-3">
+                        <h1>Azure Sands Resort</h1>
+                        <p>Exclusive tropical retreat with direct access</p>
+                        <div class="card-social">
+                            <p><i class="fa-solid fa-user"></i>100-550 guests</p>
+                            <p><i class="fa-solid fa-location-dot"></i>goa indea</p>
+                        </div>
+                        <button>view Details</button>
+                    </div>
+                </div>
+
+                <div class="card col-lg-4 col-md-6" style="padding:0;">
+                    <div class="sig-card-img">
+                        <img src="./homeImage/./wedding-2815337_640.jpg" class="card-img-top img-fluid" alt="Wedding Image">
+                        <p>Emerald</p>
+
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                    <div class="card-body p-3">
+                        <h1>Emerald Forest Lodge</h1>
+                        <p>Secluded, rustic manor nestled in lush</p>
+                        <div class="card-social">
+                            <p><i class="fa-solid fa-user"></i>200-350 guests</p>
+                            <p><i class="fa-solid fa-location-dot"></i>assam india</p>
+                        </div>
+                        <button>view Details</button>
+                    </div>
+                </div>
+
+                <div class="card col-lg-4 col-md-6" style="padding:0;">
+                    <div class="sig-card-img">
+                        <img src="./homeImage/./10 Indian Hill Stations To Host A Heavenly Destination Wedding.jpeg" class="card-img-top img-fluid" alt="Wedding Image">
+                        <p>Himalayan</p>
+
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                    <div class="card-body p-3">
+                        <h1>The Himalayan Nest</h1>
+                        <p>Cozy, intimate setting high in the mountains beside a serene lake</p>
+                        <div class="card-social">
+                            <p><i class="fa-solid fa-user"></i>200-450 guests</p>
+                            <p><i class="fa-solid fa-location-dot"></i>manali india</p>
+                        </div>
+                        <button>view Details</button>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- Why WeddingBazaar?  -->
+
+<div class="why-container" id="path"> 
+        <div class="why-text text-center mx-auto ">
+            <h1 class="text-center mx-auto">Card Design</h1>
+            <p>choose the Best Card Design</p>
+        </div>
+        <div class="container justify-content-start" id="why">
+
+
+            <div class="card ">
+                <img src="./homeImage/./magazine.png" alt="" class="card-img-top">
+            </div>
+
+            <div class="card ">
+                <img src="./homeImage/./201.jpeg" alt="" class="card-img-top">
+            </div>
+
+            <div class="card ">
+                <img src="./homeImage/./202.jpeg" alt="" class="card-img-top">
+            </div>
+
+            <div class="card">
+                <img src="./homeImage/./208.jpeg" alt="" class="card-img-top">
+            </div>
+
+            <div class="card">
+                <img src="./homeImage/./204.jpeg" alt="" class="card-img-top">
+            </div>
+
+            <div class="card ">
+                <img src="./homeImage/./magazine.png" alt="" class="card-img-top">
+            </div>
+
+            <div class="card">
+                <img src="./homeImage/./206.jpeg" alt="" class="card-img-top">
+            </div>
+
+            <div class="card">
+                <img src="./homeImage/./207.jpeg" alt="" class="card-img-top">
+            </div>
+
+
+
+        </div>
+        <div class="why-btn">
+            <i class="fa-solid fa-arrow-left" id="why-left"></i>
+            <i class="fa-solid fa-arrow-right" id="why-right"></i>
+        </div>
+    </div> 
+
+    <!-- container-choose -->
+
+    <div class="container-fluid mt-2" id="container-choose">
+        <div class="choose-text text-center mx-auto">
+            <h1 class="signature-head">Why Choose Enchanted Venues</h1>
+            <p>why go beyond just providing a space - we create extraordinary experiences
+            </p>
+        </div>
+        <div class="container-fluid p-3" id="little">
+            <div class="row justify-content-center">
+
+                <div class="choose-box col-lg-3 mt-md-3 col-md-6 text-center ">
+                    <i class="fa-solid fa-award text-center mx-auto"></i>
+                    <h3>Leading Wedding hospitality</h3>
+                    <p>Recognized by World Travel Awards as India's Leading Wedding Venue for Hospitally</p>
+                </div>
+
+                <div class="choose-box col-lg-3 mt-md-3 col-md-6 text-center ">
+                    <i class="fa-regular text-center mx-auto fa-heart"></i>
+                    <h3>Couple's Choice</h3>
+                    <p>Voted "Best Venue" by real couples on WeddingWore india </p>
+                </div>
+
+                <div class="choose-box col-lg-3  mt-md-3 col-md-6 text-center ">
+                    <i class="fa-regular fa-star text-center mx-auto"></i>
+                    <h3>Excellence</h3>
+                    <p>Honored with the Greate Indian Wedding Award for Best Destination Wedding Setup</p>
+                </div>
+
+                <div class="choose-box col-lg-3 mt-md-3 col-md-6 text-center ">
+                    <i class="fa-regular fa-camera text-center mx-auto"></i>
+                    <h3>Iconic Shoot Location</h3>
+                    <p>Chosen by topp photographers for the Best Pre-Wedding Shoot</p>
+                </div>
+
+
+
+
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+    <!-- experience our venues virtually -->
+
+    <!-- <div class="container-fluid" id="experience-container">
+        <div class="container col-lg-7 text-center  cont" style="max-width: 600px !important;">
+            <h1>Experience Our Venues Virtually</h1>
+            <p>Take a 360 tour of our stunning venues from the comfort of your home. see every detail before
+                your visit.
+            </p>
+            <button>start virtual tour</button>
+        </div>
+    </div> -->
+
+
+
+    <div class="container-fluid" id="love-story">
+        <div class="love-text text-center mx-auto">
+            <h1>Love Stories from Happy Couples</h1>
+            <p>Hear from couples who chose Enchanted Venues for their special day</p>
+        </div>
+
+        <!-- <div class="container-fluid ">
+            <div class="mx-auto" id="love-box">
+
+                <div class="box col-6 ">
+                    <div class="stars-group">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"<i>Our wedding at Crystal Ballroom was absolutely magical. The staff exceeded our expectationla</i>"</p>
+                    <div class="box-text">
+                        <h1>sarah & Michael</h1>
+                        <small>Crystal Balroom</small>
+                    </div>
+                </div>
+
+                 <div class="box col-6">
+                    <div class="stars-group">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"<i>Our wedding at Crystal Ballroom was absolutely magical. The staff exceeded our expectationla</i>"</p>
+                    <div class="box-text">
+                        <h1>sarah & Michael</h1>
+                        <small>Crystal Balroom</small>
+                    </div>
+                </div>
+
+                 <div class="box col-6">
+                    <div class="stars-group">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"<i>Our wedding at Crystal Ballroom was absolutely magical. The staff exceeded our expectationla</i>"</p>
+                    <div class="box-text">
+                        <h1>sarah & Michael</h1>
+                        <small>Crystal Balroom</small>
+                    </div>
+                </div>
+
+                 <div class="box col-lg-6">
+                    <div class="stars-group">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"<i>Our wedding at Crystal Ballroom was absolutely magical. The staff exceeded our expectationla</i>"</p>
+                    <div class="box-text">
+                        <h1>sarah & Michael</h1>
+                        <small>Crystal Balroom</small>
+                    </div>
+                </div>
+
+                 <div class="box col-lg-6">
+                    <div class="stars-group">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"<i>Our wedding at Crystal Ballroom was absolutely magical. The staff exceeded our expectationla</i>"</p>
+                    <div class="box-text">
+                        <h1>sarah & Michael</h1>
+                        <small>Crystal Balroom</small>
+                    </div>
+                </div>
+                 <div class="box col-6">
+                    <div class="stars-group">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"<i>Our wedding at Crystal Ballroom was absolutely magical. The staff exceeded our expectationla</i>"</p>
+                    <div class="box-text">
+                        <h1>sarah & Michael</h1>
+                        <small>Crystal Balroom</small>
+                    </div>
+                </div>
+
+            
+             
+
+               
+
+               
+
+            </div>
+             <div class="love-box-btn">
+            <i class="fa-solid fa-arrow-left" id="love-left"></i>
+            <i class="fa-solid fa-arrow-right" id="love-right"></i>
+        </div>
+        </div> -->
+
+        <div class="container-fluid">
+            <div class="mx-auto" id="love-box">
+                <div class="box">
+                    <div class="stars-group">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p><i>"Our wedding at Crystal Ballroom was absolutely magical. The staff exceeded our
+                            expectations."</i></p>
+                    <div class="box-text">
+                        <h1>Sarah & Michael</h1>
+                        <small>Crystal Ballroom</small>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <div class="stars-group">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p><i>"An unforgettable day! Everything looked beautiful, and we couldn’t have been happier."</i>
+                    </p>
+                    <div class="box-text">
+                        <h1>Emma & John</h1>
+                        <small>Rose Garden Hall</small>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <div class="stars-group">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p><i>"The entire evern was executed flawlessly. The team handled eery tiny detail, making our Sangeet truly spectacular!"</i>
+                    </p>
+                    <div class="box-text">
+                        <h1>Riya & Kabir</h1>
+                        <small>Grand Oak Hall</small>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <div class="stars-group">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p><i>"We felt lie rooyalt! The service was impeccable, and the waterfront view was the perfect backdrop for our cermony"</i>
+                    </p>
+                    <div class="box-text">
+                        <h1>Sammer & Priya</h1>
+                        <small>Azure Coast Resort</small>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <div class="stars-group">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p><i>"An absolutely breathtaking location. Our guests were raving about the decor and the food for weeks afterwards. Highly recommend."</i>
+                    </p>
+                    <div class="box-text">
+                        <h1>Aisha & Rohan</h1>
+                        <small>The Heritage Place</small>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <div class="stars-group">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p><i>"The planning checklist they provided was a lifesaver! we had a stress-free wedding, and the venue photos looked incrredible"</i></p>
+                    <div class="box-text">
+                        <h1>Tarun & Divya</h1>
+                        <small>Sunset Pavilion</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="love-box-btn">
+                <i class="fa-solid fa-arrow-left" id="love-left"></i>
+                <i class="fa-solid fa-arrow-right" id="love-right"></i>
+            </div>
+        </div>
+
+    </div>
+
+
+
+    <!-- Inspirations & Blogs -->
+
+    <div class="container-fluid " id="love">
+        <div id="inspiration">
+            <div class="inspiration-text text-center ">
+                <h1>Inspirations & Blogs</h1>
+                <p>Get tips and ideas on latest and interesting wedding trends</p>
+            </div>
+            <div class="inspiration-container container col-10 p-0">
+                <div class="inspiration-round active"><img src="./homeImage/./wedding-5073997_1280.jpg" style="object-fit: cover !important;" alt=""><p>Wedding</p></div>
+                <div class="inspiration-round"><img src="./homeImage/./camera.jpeg" alt="" style="object-fit: cover !important;"><p>Photoshoot idea</p></div>
+                <div class="inspiration-round"><img src="./homeImage/./happy (1).jpeg" alt="" style="object-fit: cover !important;"><p>Birthday</p></div>
+                <div class="inspiration-round"><img src="./homeImage/./Romantic Couple Sunset Wallpaper, Love Theme, Field of Flowers.jpeg" alt="" style="object-fit: cover !important;"><p>Honeymoon</p></div>
+                <div class="inspiration-round"><img src="./homeImage/./happy (2).jpg" alt="" style="object-fit: cover !important;"><p>Decoration</p></div>
+               
+            </div>
+
+            <div class="container col-12 ins-card">
+
+                <div class="rwo justify-content-center align-items-center active ">
+                    
+                        <div class="card">
+                           <img src="./homeImage/./wedding-2815343_1280.jpg" alt=""> 
+                             <a href=""><div class="p-2">
+                                 <h1 class="ins-title">Trending: The Best Wedding Photography Poses You Need to Try</h1>
+                            <h4 class="ins-text">Photography & Ideas</h4>
+                            <p>12 oct 2023</p>
+                             </div></a>
+                        </div>
+
+                        <div class="card">
+                           <img src="./homeImage/./1.jpeg" alt=""> 
+                             <a href=""><div class="p-2">
+                                 <h1 class="ins-title">Trending: Modern Mandap Designs: Simple & Sustainable Ideas</h1>
+                            <h4 class="ins-text">Wedding Photography</h4>
+                            <p>01 Dec 2023</p>
+                             </div></a>
+                        </div>
+
+                        <div class="card">
+                           <img src="./homeImage/./love-6971726_1280.jpg" alt=""> 
+                             <a href=""><div class="p-2">
+                                 <h1 class="ins-title">Trending: Essential Tips For Planning a Destination Wedding</h1>
+                            <h4 class="ins-text">Wedding Photography</h4>
+                            <p>28 oct 2015</p>
+                             </div></a>
+                        </div>
+
+                        
+                </div>
+
+                <div class="rwo justify-content-center align-items-center">
+                    
+                      
+
+                         <div class="card">
+                             <img src="./homeImage/./Pre-Birthday Shoots by InfLens _ InfLens Birth.jpeg" alt="">
+                             <div class="p-2">
+                               <a href=""> <h1 class="ins-title">Trending: Must-Try Poses for your Baby Photoshoot for Baby!</h1>
+                            <h4 class="ins-text">Photoshoot idea</h4>
+                            <p>08 May 2012</p>
+                             </a> </div>
+                        </div>
+
+                         <div class="card">
+                             <img src="./homeImage/./round.jpeg" alt="">
+                             <div class="p-2">
+                               <a href=""> <h1 class="ins-title">Trending: Hidden Gems Unique Location for Pre-wedding Shoots</h1>
+                            <h4 class="ins-text">Photography & Locations</h4>
+                            <p>12 Dec 2020</p>
+                             </a> </div>
+                        </div>
+
+                         <div class="card">
+                             <img src="./homeImage/./download (4).jpeg" alt="">
+                             <div class="p-2">
+                               <a href=""> <h1 class="ins-title">Trending: Capture the Magic Essential Candid Photography Tips!</h1>
+                            <h4 class="ins-text">BabyShower Function</h4>
+                            <p>28 Apl 2015</p>
+                             </a> </div>
+                        </div>
+ 
+                </div>
+
+                 <div class="rwo justify-content-center align-items-center ">
+                    
+                        <div class="card">
+                           <img src="./homeImage/./The Cake Cutting !.jpeg" alt=""> 
+                             <a href=""><div class="p-2">
+                                 <h1 class="ins-title">Trending: 10 Exciting & Unique Theme Ideas for a Milestone Birthday Bech!</h1>
+                            <h4 class="ins-text">Birthday</h4>
+                            <p>08 jul 2024</p>
+                             </div></a>
+                        </div>
+
+                        <div class="card">
+                           <img src="./homeImage/./download (2).jpeg" alt=""> 
+                             <a href=""><div class="p-2">
+                                 <h1 class="ins-title">Trending: Stree-Free Birthday:A step-by-step Planning Checklist!</h1>
+                            <h4 class="ins-text">Birthday Planning</h4>
+                            <p>22 Feb 2015</p>
+                             </div></a>
+                        </div>
+
+                        <div class="card">
+                           <img src="./homeImage/./FREE _IMG.jpeg" alt=""> 
+                             <a href=""><div class="p-2">
+                                 <h1 class="ins-title">Trending: The Untimate Gift Guide for Every Types of Person!</h1>
+                            <h4 class="ins-text">Birthday</h4>
+                            <p>01 Apr 2024</p>
+                             </div></a>
+                        </div>
+
+                        
+                </div>
+
+                <div class="rwo justify-content-center align-items-center">
+                    
+                      
+
+                         <div class="card">
+                             <img src="./homeImage/./valentines-day-background-7144049_1280.jpg" alt="">
+                             <div class="p-2">
+                               <a href=""> <h1 class="ins-title">Trending: Beyond Roses: Exotic and Rare Flowers for Your Wedding Decor!</h1>
+                            <h4 class="ins-text">Decoration</h4>
+                            <p>16 Sep 2022</p>
+                             </a> </div>
+                        </div>
+
+                         <div class="card">
+                             <img src="./homeImage/./happy-valentines-day-4615557_1280.jpg" alt="">
+                             <div class="p-2">
+                               <a href=""> <h1 class="ins-title">Trending: Creating Magic With Light: 7 Trends in Wedding illumination!</h1>
+                            <h4 class="ins-text">Decoration</h4>
+                            <p>29 Mar 2020</p>
+                             </a> </div>
+                        </div>
+
+                         <div class="card">
+                             <img src="./homeImage/./park-7407081_1280.jpg" alt="">
+                             <div class="p-2">
+                               <a href=""> <h1 class="ins-title">Trending: Going Green Eco-Friendly Decoration ideas that Don't Compromise Style!</h1>
+                            <h4 class="ins-text">Decoration</h4>
+                            <p>10 Nav 2015</p>
+                             </a> </div>
+                        </div>
+ 
+                </div>
+
+
+                  <div class="rwo justify-content-center align-items-center ">
+                    
+                        <div class="card">
+                           <img src="./homeImage/./Ritz Carlton Bacara Santa Barbara Indian Wedding _ Roshni & Arjun.jpeg" alt=""> 
+                             <a href=""><div class="p-2">
+                                 <h1 class="ins-title">Trending: Organza Flowers For Wedding Décor Are Here To Stay!</h1>
+                            <h4 class="ins-text">wedding planning</h4>
+                            <p>28 oct 2015</p>
+                             </div></a>
+                        </div>
+
+                        <div class="card">
+                           <img src="./homeImage/./Beach wedding decor.jpeg" alt=""> 
+                             <a href=""><div class="p-2">
+                                 <h1 class="ins-title">Trending: Organza Flowers For Wedding Décor Are Here To Stay!</h1>
+                            <h4 class="ins-text">wedding planning</h4>
+                            <p>28 oct 2015</p>
+                             </div></a>
+                        </div>
+
+                        <div class="card">
+                           <img src="./homeImage/./rose.jpeg" alt=""> 
+                             <a href=""><div class="p-2">
+                                 <h1 class="ins-title">Trending: Organza Flowers For Wedding Décor Are Here To Stay!</h1>
+                            <h4 class="ins-text">wedding planning</h4>
+                            <p>28 oct 2015</p>
+                             </div></a>
+                        </div>
+
+                        
+                </div>
+
+                 <!-- <div class="rwo justify-content-center align-items-center">
+                    
+                        <div class="card">
+                            <img src="./5.jpeg" alt="">
+                             <div class="p-2">
+                                 <h1 class="ins-title">Trending: Organza Flowers For Wedding Décor Are Here To Stay!</h1>
+                            <h4 class="ins-text">wedding planning</h4>
+                            <p>28 oct 2015</p>
+                             </div>
+                        </div>
+
+                         <div class="card">
+                            <img src="./5.jpeg" alt="">
+                             <div class="p-2">
+                                 <h1 class="ins-title">Trending: Organza Flowers For Wedding Décor Are Here To Stay!</h1>
+                            <h4 class="ins-text">wedding planning</h4>
+                            <p>28 oct 2015</p>
+                             </div>
+                        </div>
+
+                         <div class="card">
+                            <img src="./5.jpeg" alt="">
+                             <div class="p-2">
+                                 <h1 class="ins-title">Trending: Organza Flowers For Wedding Décor Are Here To Stay!</h1>
+                            <h4 class="ins-text">wedding planning</h4>
+                            <p>28 oct 2015</p>
+                             </div>
+                        </div>
+ 
+                </div>
+
+                <div class="rwo justify-content-center align-items-center">
+                    
+                        <div class="card">
+                            <img src="./3 (2).jpeg" alt="">
+                             <div class="p-2">
+                                 <h1 class="ins-title">Trending: Organza Flowers For Wedding Décor Are Here To Stay!</h1>
+                            <h4 class="ins-text">wedding planning</h4>
+                            <p>28 oct 2015</p>
+                             </div>
+                        </div>
+
+                         <div class="card">
+                             <img src="./3 (2).jpeg" alt="">
+                             <div class="p-2">
+                                 <h1 class="ins-title">Trending: Organza Flowers For Wedding Décor Are Here To Stay!</h1>
+                            <h4 class="ins-text">wedding planning</h4>
+                            <p>28 oct 2015</p>
+                             </div>
+                        </div>
+
+                         <div class="card">
+                             <img src="./3 (2).jpeg" alt="">
+                             <div class="p-2">
+                                 <h1 class="ins-title">Trending: Organza Flowers For Wedding Décor Are Here To Stay!</h1>
+                            <h4 class="ins-text">wedding planning</h4>
+                            <p>28 oct 2015</p>
+                             </div>
+                        </div>
+ 
+                </div>
+
+                 <div class="rwo justify-content-center align-items-center">
+                    
+                        <div class="card">
+                            <img src="./5.jpeg" alt="">
+                             <div class="p-2">
+                                 <h1 class="ins-title">Trending: Organza Flowers For Wedding Décor Are Here To Stay!</h1>
+                            <h4 class="ins-text">wedding planning</h4>
+                            <p>28 oct 2015</p>
+                             </div>
+                        </div>
+
+                         <div class="card">
+                            <img src="./5.jpeg" alt="">
+                             <div class="p-2">
+                                 <h1 class="ins-title">Trending: Organza Flowers For Wedding Décor Are Here To Stay!</h1>
+                            <h4 class="ins-text">wedding planning</h4>
+                            <p>28 oct 2015</p>
+                             </div>
+                        </div>
+
+                         <div class="card">
+                            <img src="./5.jpeg" alt="">
+                             <div class="p-2">
+                                 <h1 class="ins-title">Trending: Organza Flowers For Wedding Décor Are Here To Stay!</h1>
+                            <h4 class="ins-text">wedding planning</h4>
+                            <p>28 oct 2015</p>
+                             </div>
+                        </div>
+ 
+                </div> -->
+
+
+
+
+
+            </div>
+
+
+
+        </div>
+    </div>
+
+
+<!-- 
+    <footer> -->
+
+     
+         <div class="container-fluid p-2" id="footer">
+            <div class="row justify-content-center   " style="margin:15px 0px !important;">
+                <div class="list col-lg-2 col-md-6 col-12">
+                    <h1 style="font-size:25px !important;margin-top:30px !important ;"> <span>wedding </span>Bazzer
+                    </h1>
+                </div>
+                <div class="list col-lg-2 col-md-6 col-12">
+                    <h1>know about us     </h1>
+                    <li><a href="">About us </a>       </li>
+                    <li><a href="">Careers  </a>       </li>
+                    <li><a href="">Contact us</a>      </li>
+                </div>
+                <div class="list col-lg-2 col-md-6 col-12">
+                    <h1>Other Service</h1>
+                    <li><a href="">Mandop</a></li>
+                    <li><a href="">make my wedding</a></li>
+                    
+                </div>
+                <div class="list col-lg-2 col-md-6 col-12">
+                    <h1>we need to know</h1>
+                    <li><a href="">wedding guest post</a></li>
+                    <li><a href="">wedding plan</a></li>
+                    <li><a href="">privicy policy</a></li>
+                </div>
+                 <div class="list col-lg-2 col-md-6 col-12">
+                    <h1>follow us</h1>
+                    <div class="foot-list">
+                        <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-facebook-f"></i>
+                    <i class="fa-brands fa-whatsapp"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Bootstrap Script -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="index.js"></script>
+</body>
+
+</html>
+
+
+
+
+

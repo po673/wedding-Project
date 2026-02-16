@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css2?family=Allura&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Style+Script&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;}
+  
+  :root {
+  --pink: rgb(244, 24, 90);
+}
+   html, body {
+        height: 100%;
+      
+      }
+      body {
+        background: rgb(210, 208, 208) !important;
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      
+    }
+
+
+
+        .navbar {
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  width: 100% !important;
+  display: flex;
+  box-shadow: 0px 0px 5px rgba(0, 0, 0, .3);
+  background-color: white !important;
+  z-index:1000;
+}
+.navbar-toggler{
+  border:none !important;
+}
+#menu{
+  font-size:30px;
+  border:none;
+  color:var(--pink);
+}
+
+.navbar-brand {
+  font-size: 30px !important;
+  font-weight: 600;
+  margin-left: 120px;
+}
+
+.navbar-brand span {
+  color: var(--pink);
+}
+
+.navbar-nav {
+  gap: 40px;
+}
+
+.navbar-nav .nav-link {
+  color: black !important;
+  font-size:0.93rem !important;
+  position: relative;
+}
+.login{
+  padding:10px 20px !important;
+  border-radius:10px !important;
+  background-color: var(--pink)!important;
+  color:white !important;
+  text-transform: capitalize;
+  overflow: hidden;
+  border:none;
+  outline:none;
+}
+
+.navbar-nav .nav-link::before {
+  content: "";
+  position: absolute;
+  bottom: -3px;
+  left: 0;
+  width: 0;
+  height: 3px;
+  background-color: var(--pink);
+  transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover::before {
+  width: 100%;
+}
+
+
+      .full-page {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 2rem;
+      }
+      .card {
+        width: 100%;
+        max-width: 980px;
+        border-radius: 12px;
+        box-shadow: 0 8px 30px rgba(20,40,80,0.10);
+      }
+      .form-section-title {
+        font-weight: 600;
+        letter-spacing: 0.2px;
+      }
+      .required::after { content: " *"; color: #c00; }
+
+      /* POPUP STYLES */
+      #popupOverlay {
+        position: fixed;
+        inset: 0;
+        background: rgba(0,0,0,0.65);
+        display: none;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+        z-index: 5000;
+      }
+
+      #popupBox {
+        background: white;
+        width: 95%;
+        max-width: 900px;
+        padding: 25px;
+        border-radius: 12px;
+        max-height: 90vh;
+        overflow-y: auto;
+        animation: fadeIn .3s ease;
+      }
+
+      @keyframes fadeIn {
+        from {opacity: 0; transform: translateY(-10px);}
+        to {opacity: 1; transform: translateY(0);}
+      }
+
+      .popup-img {
+        width: 120px;
+        height: 150px;
+        object-fit: cover;
+        border-radius: 8px;
+        border: 2px solid #ddd;
+      }
+
+      .close-btn {
+        background:var(--pink);
+        color:#fff;
+        padding:8px 20px;
+        border:none;
+        border-radius:6px;
+        margin-top: 10px;
+      }
+    
+
+  .form-control:focus {
+  /* border:1px solid var(--pink) !important;   */
+  border: none !important;
+  box-shadow:0px 0px 10px var(--pink) !important; /* Blue outline glow */
+}

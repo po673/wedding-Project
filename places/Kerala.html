@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Wedding Vendors</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #f9f9f9;
+      font-family: 'Segoe UI', sans-serif;
+    }
+:root {
+  --pink: rgb(244, 24, 90);
+}
+    .vendor-card img {
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .badge-custom {
+      background-color: var(--pink);
+    }
+
+    .hero {
+      background: linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)),
+      url('https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac') center/cover;
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+    }
+    .city{
+        font-size: 50px !important;
+        text-transform: capitalize !important;
+        color: var(--pink);
+        font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <h1 class="city">Kerela</h1>
+  <h1 class="fw-bold">Wedding Vendors</h1>
+  <p class="lead">Find the perfect vendors for your big day</p>
+</section>
+
+<!-- FILTER -->
+<!-- <div class="container my-4">
+  <div class="row">
+    <div class="col-md-4 mx-auto">
+      <select class="form-select">
+        <option selected>Filter by Vendor Type</option>
+        <option>Makeup Artist</option>
+        <option>Photographer</option>
+        <option>Decorator</option>
+        <option>Caterer</option>
+        <option>Wedding Planner</option>
+      </select>
+    </div>
+  </div>
+</div> -->
+
+<!-- VENDOR LIST -->
+<div class="container mt-5">
+  <div class="row g-4">
+
+    <!-- Vendor Card -->
+    <div class="col-md-4">
+      <div class="card vendor-card shadow-sm">
+        <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f" class="card-img-top" alt="Makeup Artist">
+        <div class="card-body">
+          <h5 class="card-title">Bridal Makeup Studio</h5>
+          <span class="badge badge-custom mb-2">Makeup Artist</span>
+          <p class="card-text mt-2">Professional bridal and party makeup with premium products.</p>
+           <p class="mb-3">Kerela India</p>
+          <p class="fw-bold">₹15,000 onwards</p>
+          <button class="btn btn-outline-danger w-100">View Details</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Vendor Card -->
+    <div class="col-md-4">
+      <div class="card vendor-card shadow-sm">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552" class="card-img-top" alt="Photographer">
+        <div class="card-body">
+          <h5 class="card-title">Dream Wedding Photography</h5>
+          <span class="badge badge-custom mb-2">Photographer</span>
+          <p class="card-text mt-2">Candid & traditional wedding photography and videography.</p>
+          <p class="mb-3">kerela India</p>
+          <p class="fw-bold">₹40,000 onwards</p>
+          <button class="btn btn-outline-danger w-100">View Details</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Vendor Card -->
+    <div class="col-md-4">
+      <div class="card vendor-card shadow-sm">
+        <img src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92" class="card-img-top" alt="Decorator">
+        <div class="card-body">
+          <h5 class="card-title">Royal Wedding Decor</h5>
+          <span class="badge badge-custom mb-2">Decorator</span>
+          <p class="card-text mt-2">Stage, mandap & floral decoration with luxury themes.</p>
+           <p class="mb-3">kerela India</p>
+          <p class="fw-bold">₹60,000 onwards</p>
+          <button class="btn btn-outline-danger w-100">View Details</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="text-center mt-5 py-4 bg-light">
+  <p class="mb-0">© 2025 Wedding Website | All Rights Reserved</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
